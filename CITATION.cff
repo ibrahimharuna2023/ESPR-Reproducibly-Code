@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Code and data for: Reproducing published capacitor-placement results on the IEEE 33- and 69-bus systems"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+authors:
+  - family-names: Adamu
+    given-names: Haruna Ibrahim
+    affiliation: "Department of Electrical/Electronic Engineering, University of Abuja, Nigeria"
+    email: ibrahim.haruna2023@uniabuja.edu.ng
+  - family-names: Ashigwuike
+    given-names: Evans C.
+    affiliation: "Department of Electrical/Electronic Engineering, University of Abuja, Nigeria"
+  - name: "Abdullahi Mohammed S. B."
+    affiliation: "Department of Electrical/Electronic Engineering, University of Abuja, Nigeria"
+  - family-names: Ejimofoh
+    given-names: Chijioke
+    affiliation: "Department of Electrical/Electronic Engineering, University of Abuja, Nigeria"
+keywords:
+  - capacitor placement
+  - distribution systems
+  - reproducibility
+  - IEEE 33-bus
+  - IEEE 69-bus

@@ -1,0 +1,9 @@
+key,value
+name,
+base_kV,
+base_MVA,
+slack_V_pu,1.0
+source,
+permission,
+collection_date,
+supply_hours_per_day,24

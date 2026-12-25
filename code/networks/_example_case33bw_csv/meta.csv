@@ -1,0 +1,6 @@
+key,value
+name,case33bw
+base_kV,12.66
+base_MVA,10
+slack_V_pu,1
+source,exported from MATPOWER case33bw

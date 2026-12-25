@@ -1,0 +1,14 @@
+study,method,system,data_used,reported_loss_kW,capacitors,source
+Tamilselvan et al. 2018,FPA,33-bus,variant,139.075,30:900;13:450;24:450,Alex. Eng. J. 57 (2018) 2775-2786
+Tahir et al. 2022,MPSO case 1,33-bus,variant,137.37,8:320;16:340;24:500;30:660;32:380,Energies 15 (2022) 2452
+Tahir et al. 2022,MPSO case 2,33-bus,variant,141.23,13:425;30:1125,Energies 15 (2022) 2452
+Shuaib et al. 2014,GSO,33-bus,variant,143.76,8:900;30:760;31:250,Proc. ICECC 2014 pp. 86-91
+Shuaib et al. 2015,GSA,33-bus,variant,134.5,13:450;15:800;26:350,Int. J. Electr. Power Energy Syst. 64 (2015) 384-397
+Kishore et al. 2018,Fuzzy-IBFOA,33-bus,standard,131.78,18:695;30:850;25:525,Energies 11 (2018) 766 Table 1
+Tamilselvan et al. 2018,FPA,69-bus,standard,145.86,11:450;61:1350;22:150,Alex. Eng. J. 57 (2018) 2775-2786
+Sultana and Roy 2014,TLBO,69-bus,standard,146.80,22:300;61:1050;62:300,Int. J. Electr. Power Energy Syst. 54 (2014) 387-398
+Tahir et al. 2022,MPSO case 1,69-bus,standard,144.79,21:320;61:1200;64:230,Energies 15 (2022) 2452
+Tahir et al. 2022,MPSO case 2,69-bus,standard,145.27,18:300;61:1400,Energies 15 (2022) 2452
+Abdelaziz et al. 2016,FPA,69-bus,standard,145.78,21:250;61:1250,Eng. Sci. Technol. Int. J. 19 (2016) 610-618
+Shuaib et al. 2015,GSA,69-bus,standard,145.9,26:150;13:150;15:1050,Int. J. Electr. Power Energy Syst. 64 (2015) 384-397
+Kishore et al. 2018,Fuzzy-IBFOA,69-bus,standard,143.97,65:432;60:420;10:828,Energies 11 (2018) 766 Table 3

@@ -1,0 +1,11 @@
+network,method_or_item,best_or_value,median_loss_kW,median_kvar,runs_below_best_published,worst_loss_kW,dominated_by_published
+case33bw,PSO,131.5304586,134.8787195,2225,0,137.3505008,28
+case33bw,PSO-HS,133.2106248,135.3875456,2175,0,138.5442468,28
+case33bw,Best published,131.2206607,NaN,NaN,NaN,NaN,NaN
+case33bw,Loss-only search,129.6918782,NaN,2450,NaN,NaN,NaN
+case33bw,Signed-rank p (loss; PSO vs PSO-HS),0.1180070201,NaN,NaN,NaN,NaN,NaN
+case69,PSO,145.5562451,146.779207,2275,1,150.3298433,29
+case69,PSO-HS,144.8542409,146.600496,2250,2,149.2095402,28
+case69,Best published,145.6590703,NaN,NaN,NaN,NaN,NaN
+case69,Loss-only search,143.6183411,NaN,2850,NaN,NaN,NaN
+case69,Signed-rank p (loss; PSO vs PSO-HS),0.1812415509,NaN,NaN,NaN,NaN,NaN
